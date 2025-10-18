@@ -1,0 +1,16 @@
+.git
+.gitignore
+README.md
+.env
+.env.local
+.env.production
+docker-compose.yml
+.dockerignore
+Dockerfile
+.vscode
+.idea
+*.md
+.DS_Store
+Thumbs.db
+*.log
+

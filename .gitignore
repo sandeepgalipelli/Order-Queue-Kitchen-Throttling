@@ -1,0 +1,56 @@
+# Environment variables (sensitive data)
+.env
+.env.local
+.env.production
+
+# Docker volumes and data
+mysql-data/
+data/
+
+# PHP Dependencies
+vendor/
+src/vendor/
+
+# Composer lock (keep composer.json, ignore lock for library projects)
+# Note: For applications, you may want to commit composer.lock
+# We'll keep src/composer.lock but ignore root composer.lock if it's just for dev
+
+# IDE and Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.buildpath
+.settings/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.bak
+
+# Logs and cache
+*.log
+logs/
+*.cache
+.phpunit.cache/
+.phpunit.result.cache
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Build artifacts
+dist/
+build/
+
+# Testing
+coverage/
+.phpunit.cache
+
+# Other
+*.pdf
+
